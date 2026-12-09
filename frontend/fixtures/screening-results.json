@@ -1,0 +1,28 @@
+{
+  "graded": {
+    "status": "graded",
+    "grade": 2,
+    "label": "Moderate",
+    "confidence": 0.76,
+    "review_status": "professional_review",
+    "explanation": {
+      "status": "unavailable",
+      "overlay_data_url": null
+    },
+    "message": "Synthetic example. Review the image with an eye-care professional.",
+    "model_version": "fixture"
+  },
+  "ungradable": {
+    "status": "ungradable",
+    "grade": null,
+    "label": null,
+    "confidence": null,
+    "review_status": "retake_or_review",
+    "explanation": {
+      "status": "not_applicable",
+      "overlay_data_url": null
+    },
+    "message": "The image could not be graded. Retake the image or request professional review.",
+    "model_version": "fixture"
+  }
+}
